@@ -10,6 +10,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+.entity-entry {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.entity-thumbnail {
+    width: 112px;
+    height: 112px;
+    flex: 0 0 112px;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    background: var(--background);
+}
+
+.entity-entry .story-entry-info {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .entity-entry {
+        gap: 12px;
+    }
+
+    .entity-thumbnail {
+        width: 88px;
+        height: 88px;
+        flex-basis: 88px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -86,7 +120,13 @@ the Library's cosmology and narratives.
 
 <div class="story-list">
 
-<a href="../entities/entity-001.html" class="story-entry">
+<a href="../entities/entity-001.html" class="story-entry entity-entry">
+
+<img
+src="../images/entities/entity-001.png"
+alt="Illustrative representation of WL-Σ-01"
+class="entity-thumbnail"
+>
 
 <div class="story-entry-info">
 
