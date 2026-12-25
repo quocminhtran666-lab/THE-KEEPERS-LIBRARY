@@ -1,0 +1,1027 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Keeper's Library — Archive record concerning the White Space, a non-spatial domain of existence.">
+    <title>WHITE SPACE | The Keeper's Library</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .record-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 42px 28px 70px;
+        }
+
+        .record-header {
+            border-bottom: 2px solid var(--accent, #a52c35);
+            padding-bottom: 24px;
+            margin-bottom: 30px;
+        }
+
+        .record-label {
+            color: var(--accent, #a52c35);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .record-header h1 {
+            font-size: clamp(30px, 5vw, 46px);
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .record-subtitle {
+            color: var(--muted, #747982);
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .record-metadata {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0;
+            background: var(--surface, #fff);
+            border: 1px solid var(--border, #d9dadd);
+            margin: 25px 0 38px;
+        }
+
+        .metadata-item {
+            padding: 15px 18px;
+            border-bottom: 1px solid var(--border, #d9dadd);
+        }
+
+        .metadata-item:nth-child(odd) {
+            border-right: 1px solid var(--border, #d9dadd);
+        }
+
+        .metadata-label {
+            display: block;
+            color: var(--muted, #747982);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .metadata-value {
+            font-size: 14px;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+
+        .record-toc {
+            background: var(--surface, #fff);
+            border: 1px solid var(--border, #d9dadd);
+            padding: 22px 26px;
+            margin-bottom: 42px;
+        }
+
+        .record-toc h2 {
+            font-size: 16px;
+            margin-bottom: 14px;
+        }
+
+        .record-toc ol {
+            padding-left: 22px;
+            columns: 2;
+            column-gap: 35px;
+        }
+
+        .record-toc li {
+            margin: 7px 0;
+            break-inside: avoid;
+            font-size: 13px;
+        }
+
+        .record-toc a {
+            color: var(--text, #25282d);
+            text-decoration: none;
+        }
+
+        .record-toc a:hover {
+            color: var(--accent, #a52c35);
+        }
+
+        .record-section {
+            margin: 0 0 42px;
+            scroll-margin-top: 25px;
+        }
+
+        .record-section h2 {
+            font-size: 22px;
+            line-height: 1.4;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border, #d9dadd);
+        }
+
+        .record-section h3 {
+            font-size: 17px;
+            margin: 25px 0 12px;
+        }
+
+        .record-section h4 {
+            font-size: 15px;
+            margin: 20px 0 9px;
+        }
+
+        .record-section p {
+            line-height: 1.85;
+            margin: 0 0 15px;
+            font-size: 15px;
+        }
+
+        .record-section ul,
+        .record-section ol {
+            padding-left: 25px;
+            margin: 12px 0 20px;
+        }
+
+        .record-section li {
+            line-height: 1.8;
+            margin: 5px 0;
+            font-size: 15px;
+        }
+
+        .record-quote {
+            border-left: 3px solid var(--accent, #a52c35);
+            padding: 16px 22px;
+            margin: 22px 0;
+            background: rgba(128, 128, 128, 0.07);
+            font-size: 16px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .record-note {
+            border: 1px solid var(--border, #d9dadd);
+            padding: 18px 20px;
+            margin: 20px 0;
+            background: var(--surface, #fff);
+            line-height: 1.8;
+        }
+
+        .record-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent, #a52c35);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .record-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            .record-container {
+                padding: 28px 17px 50px;
+            }
+
+            .record-metadata {
+                grid-template-columns: 1fr;
+            }
+
+            .metadata-item:nth-child(odd) {
+                border-right: none;
+            }
+
+            .record-toc ol {
+                columns: 1;
+            }
+
+            .record-section h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <div class="sidebar-header">
+        <div class="sidebar-logo">THE KEEPER'S LIBRARY</div>
+        <div class="sidebar-subtitle">ARCHIVE OF EXISTENCE</div>
+    </div>
+
+    <nav class="sidebar-nav">
+        <a href="../index.html">Home</a>
+        <a href="../pages/cosmology.html" class="active">Cosmology</a>
+        <a href="../pages/narrative.html">The Narrative</a>
+        <a href="../pages/entities.html">Entities</a>
+        <a href="../pages/about.html">About the Library</a>
+        <a href="../index.html#directory">Index</a>
+    </nav>
+</aside>
+
+<main class="main-content">
+<div class="record-container">
+
+    <header class="record-header">
+        <div class="record-label">THE KEEPER'S LIBRARY · DOMAIN RECORD</div>
+        <h1>WHITE SPACE</h1>
+        <div class="record-subtitle">
+            ARCHIVE OF EXISTENCE · NON-SPATIAL DOMAIN
+        </div>
+    </header>
+
+    <div class="record-metadata">
+        <div class="metadata-item">
+            <span class="metadata-label">Archive Designation</span>
+            <div class="metadata-value">WHITE SPACE</div>
+        </div>
+        <div class="metadata-item">
+            <span class="metadata-label">Classification</span>
+            <div class="metadata-value">Non-Spatial Domain of Existence</div>
+        </div>
+        <div class="metadata-item">
+            <span class="metadata-label">Status</span>
+            <div class="metadata-value">Existing / State Undeterminable</div>
+        </div>
+        <div class="metadata-item">
+            <span class="metadata-label">Verification Level</span>
+            <div class="metadata-value">Partial</div>
+        </div>
+        <div class="metadata-item" style="grid-column: 1 / -1;">
+            <span class="metadata-label">Recorded Association</span>
+            <div class="metadata-value">
+                <a href="../entities/entity-001.html">
+                    WL-Σ-01 — THE EATER OF ERASED THINGS
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="record-toc">
+        <h2>CONTENTS</h2>
+        <ol>
+            <li><a href="#section-1">Summary</a></li>
+            <li><a href="#section-2">Fundamental Nature</a></li>
+            <li><a href="#section-3">Spatial Structure</a></li>
+            <li><a href="#section-4">Time and Sequence</a></li>
+            <li><a href="#section-5">Causality</a></li>
+            <li><a href="#section-6">Fundamental Rules</a></li>
+            <li><a href="#section-7">Primordial Disintegration</a></li>
+            <li><a href="#section-8">Consciousness Particles</a></li>
+            <li><a href="#section-9">Forms of Existence</a></li>
+            <li><a href="#section-10">Perception and Communication</a></li>
+            <li><a href="#section-11">Relationship with WL-Σ-01</a></li>
+            <li><a href="#section-12">Limitations and Unknowns</a></li>
+            <li><a href="#section-13">Core Proposition</a></li>
+        </ol>
+    </nav>
+
+    <section class="record-section" id="section-1">
+        <h2>I. Summary</h2>
+
+        <p>
+            The White Space is a domain of existence that possesses no spatial
+            dimensions whatsoever. It is neither an empty interval between
+            worlds nor an infinite space in the conventional sense. The concept
+            of a "place" is used solely as a limited descriptive instrument.
+        </p>
+
+        <p>
+            Within the White Space, everything that exists manifests in the
+            form of consciousness. "Consciousness" here does not refer merely
+            to thought, memory, or an individual's capacity for self-awareness.
+            It is an abstract condition that allows something to be perceived
+            as a reality, an essence, or a meaningful form of existence.
+        </p>
+
+        <p>
+            When an existence enters the White Space, the structure that makes
+            it what it is begins to disintegrate. This process is not merely
+            destruction. The White Space separates an existence from the
+            relationships and principles that allow it to be recognized as
+            a whole. What remains may coalesce into consciousness particles.
+        </p>
+
+        <p>
+            Consciousness particles are not detached thoughts. They are
+            abstract units carrying traces of the nature, meaning, and
+            conditions of existence of something after its origin can no
+            longer maintain its original form.
+        </p>
+
+        <p>
+            The accumulation of consciousness particles is believed to have
+            led to the formation of WL-Σ-01. It remains impossible to determine
+            whether this entity is an individual, a process, or a residual
+            structure of the White Space itself.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-2">
+        <h2>II. Fundamental Nature</h2>
+
+        <h3>1. The White Space Is Not Nothingness</h3>
+
+        <p>
+            Nothingness is understood as a state in which nothing exists.
+            The White Space does not conform to this definition.
+        </p>
+
+        <p>
+            Within the White Space, existence does not simply disappear.
+            Instead, it loses its original manner of existing. A body is no
+            longer a body, yet the principles of life, continuity, or
+            distinction may still remain. A death is no longer associated
+            with the one who died, yet the meaning of cessation may persist.
+        </p>
+
+        <p>
+            The White Space preserves the abstract aspects of existence after
+            removing their concrete structures.
+        </p>
+
+        <h3>2. Consciousness as a Condition for the Perception of Reality</h3>
+
+        <p>
+            Consciousness within the White Space is not an activity of the
+            brain. It is the relationship between an existence and the meaning
+            that allows that existence to be identified.
+        </p>
+
+        <p>
+            A consciousness particle may carry the principle of "being born",
+            "existing separately", "being subject to influence", or "having
+            an origin". It does not need to think about these principles.
+            Their presence is already the particle's form of existence.
+        </p>
+
+        <p>Three levels can be distinguished:</p>
+
+        <ul>
+            <li><strong>Thought:</strong> The activity of a subject.</li>
+            <li><strong>Perception:</strong> The relationship between a subject and what is perceived.</li>
+            <li><strong>Consciousness Particle:</strong> The abstract trace of the condition that allows an existence to be perceived as a meaningful reality.</li>
+        </ul>
+
+        <h3>3. Presence Is Equivalent to the Possibility of Being Perceived</h3>
+
+        <p>
+            In conventional domains of existence, an object may be present
+            without being aware of itself. Within the White Space, the presence
+            of something is determined by whether it can still produce some
+            form of distinction within the cognitive structure of reality.
+        </p>
+
+        <p>
+            Something without thought may still leave a trace. Something
+            without form may still be distinguished. Something without a
+            subject may still maintain a principle of existence.
+        </p>
+
+        <div class="record-quote">
+            Something is present when its nature or meaning can still produce
+            a distinction within reality.
+        </div>
+    </section>
+
+    <section class="record-section" id="section-3">
+        <h2>III. Spatial Structure</h2>
+
+        <h3>1. Absence of Spatial Dimensions</h3>
+
+        <p>
+            The White Space possesses no length, width, or height. There is
+            also no evidence of an alternative spatial dimension in the
+            geometric sense.
+        </p>
+
+        <p>The following concepts have no stable validity within it:</p>
+
+        <ul>
+            <li>Distance.</li>
+            <li>Direction.</li>
+            <li>Position.</li>
+            <li>Surface.</li>
+            <li>Inside and outside.</li>
+            <li>Near and far.</li>
+            <li>Boundary.</li>
+            <li>Size.</li>
+        </ul>
+
+        <p>
+            One consciousness may be "near" another without moving. Something
+            may "enter" the White Space without crossing any physical boundary.
+        </p>
+
+        <p>
+            Terms such as "entering", "approaching", and "center" describe
+            changes in ontological or perceptual relationships only.
+        </p>
+
+        <h3>2. Apparent Space</h3>
+
+        <p>
+            Many existences perceive the White Space as an endless expanse
+            of white emptiness. This image may be the form created by
+            perception when its points of reference in matter, direction,
+            and scale are no longer available.
+        </p>
+
+        <p>
+            The White Space may not be white, empty, or expansive. "White"
+            may be a manifestation of sensory distinctions being reduced
+            to a minimum.
+        </p>
+
+        <h3>3. Perceptual Distance</h3>
+
+        <p>
+            A form of non-spatial distance may exist within the White Space.
+            Two structures are considered close when they can influence
+            each other's meaning or nature.
+        </p>
+
+        <p>Proximity may manifest through:</p>
+
+        <ul>
+            <li>The ability to perceive one another.</li>
+            <li>The overlapping of principles of existence.</li>
+            <li>The reflection of ontological traces.</li>
+            <li>One structure beginning to contain conditions of existence that belong to another structure.</li>
+        </ul>
+
+        <p>
+            A consciousness may be "extremely far away" yet suddenly appear
+            within another consciousness's perceptual structure. Two things
+            may coexist within the same apparent region while having no
+            relationship with one another.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-4">
+        <h2>IV. Time and Sequence</h2>
+
+        <h3>1. No Confirmed Linear Time</h3>
+
+        <p>
+            It has not been determined whether the White Space possesses
+            a past, present, and future in the conventional sense. A principle
+            may appear without a corresponding event in the past. A perceptual
+            result may be recognized before its origin has been identified.
+        </p>
+
+        <p>
+            This does not necessarily constitute time travel. The White Space
+            may not possess time at all, but only states of existence that
+            change according to a certain sequence.
+        </p>
+
+        <h3>2. Sequence of Transformation</h3>
+
+        <p>The states are commonly described in the following order:</p>
+
+        <ol>
+            <li>An existence retains its original structure.</li>
+            <li>The relationships that constitute it begin to weaken.</li>
+            <li>The structure disintegrates.</li>
+            <li>Its principles of existence separate into consciousness particles.</li>
+            <li>The particles reflect, connect, or merge.</li>
+            <li>A new structure may form.</li>
+        </ol>
+
+        <p>
+            This sequence creates the impression of before and after.
+            It does not prove the existence of duration or a flow of time.
+        </p>
+
+        <h3>3. Age of Existence</h3>
+
+        <p>
+            It is impossible to determine how long a consciousness particle
+            has existed. "Longevity" within the White Space may simply mean
+            that the particle has not yet been incorporated into another
+            structure.
+        </p>
+
+        <p>
+            A particle that does not change is not necessarily the oldest
+            particle. It may have already lost the ability to manifest change.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-5">
+        <h2>V. Causality</h2>
+
+        <h3>1. Conventional Causality Is No Longer Complete</h3>
+
+        <p>
+            Physical causality requires a sequence of events occurring
+            through time and exerting influence through a medium. The
+            White Space does not provide these conditions.
+        </p>
+
+        <p>
+            One event does not necessarily occur before another. An influence
+            does not need to travel across a distance. A cause does not
+            necessarily exist before its result.
+        </p>
+
+        <h3>2. Structural Causality</h3>
+
+        <p>
+            Another form of causality may still be identified: structural
+            causality.
+        </p>
+
+        <p>
+            Structural causality does not cause one event to push another
+            event into occurring. Instead, it makes a state unable to
+            maintain itself in its previous form.
+        </p>
+
+        <p>Examples include:</p>
+
+        <ul>
+            <li>When the relationships between components are separated, identity can no longer be maintained.</li>
+            <li>When an essence loses its capacity for reference, it is no longer the essence of a specific individual.</li>
+            <li>When a consciousness particle is merged, it no longer retains ontological independence.</li>
+            <li>When a principle loses the system to which it applies, it may continue to exist but no longer produce the same meaning.</li>
+        </ul>
+
+        <h3>3. Disintegration Sequence</h3>
+
+        <div class="record-quote">
+            Presence → Loss of Original Connections → Disintegration of Essence
+            → Formation of Consciousness Particles → Reflection, Accumulation,
+            or Merger.
+        </div>
+
+        <p>
+            This is a descriptive model, not a fixed mechanical process
+            applicable to every case.
+        </p>
+
+        <h3>4. Ontological Paradoxes</h3>
+
+        <p>The White Space may produce states in which:</p>
+
+        <ul>
+            <li>An essence exists without an object to carry it.</li>
+            <li>A name exists without an object to which it refers.</li>
+            <li>A death exists without a corresponding life.</li>
+            <li>A law exists without a world in which it can be applied.</li>
+            <li>A meaning exists without the origin that created it.</li>
+        </ul>
+
+        <p>
+            These states are paradoxical only when evaluated through the
+            systems of causality belonging to other domains of existence.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-6">
+        <h2>VI. Fundamental Rules</h2>
+
+        <h3>Rule 1: Original Structure Is Not Absolutely Preserved</h3>
+        <p>
+            An existence entering the White Space may lose the connections
+            that make it what it is.
+        </p>
+
+        <h3>Rule 2: Relationships Disintegrate Before Essence</h3>
+        <p>
+            The White Space does not necessarily erase a component immediately.
+            It first separates that component from the relationships that
+            give it meaning within a whole.
+        </p>
+
+        <h3>Rule 3: Essence May Persist After Form Is Lost</h3>
+        <p>
+            A principle of existence may remain present even when its object,
+            body, name, or origin has disappeared.
+        </p>
+
+        <h3>Rule 4: Identity Is a Relational Structure</h3>
+        <p>
+            Identity is not an absolute attribute. It depends on continuity
+            between essence, origin, form, and perceptual relationships.
+        </p>
+
+        <h3>Rule 5: Meaning Can Become Separated from Its Origin</h3>
+        <p>
+            An existence may lose its origin while retaining the conditions
+            or meaning that once allowed it to be regarded as existent.
+        </p>
+
+        <h3>Rule 6: Principles Can Resonate</h3>
+        <p>
+            Consciousness particles may reflect one another or alter each
+            other's meaning. Resonance may occur between similar or opposing
+            principles.
+        </p>
+
+        <h3>Rule 7: Merger Does Not Equal Restoration</h3>
+        <p>
+            The merger of consciousness particles does not recreate the
+            original existence. It produces a new structure from old principles.
+        </p>
+
+        <h3>Rule 8: Accumulation Can Produce New Existence</h3>
+        <p>
+            When multiple consciousness particles maintain the same
+            relationship or structure of meaning, they may condense into
+            a new form of presence.
+        </p>
+
+        <h3>Rule 9: The Boundary of the Self Can Disintegrate</h3>
+        <p>
+            A structure may contain a principle that originally belonged
+            to another structure. In such cases, the boundary between
+            "one's own" and "not one's own" is no longer stable.
+        </p>
+
+        <h3>Rule 10: Observation Is a Form of Ontological Relationship</h3>
+        <p>
+            The recognition of a structure may create a new relationship
+            between the structure and the one recognizing it. It remains
+            unknown whether observation changes the object or merely
+            reveals a relationship that already existed.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-7">
+        <h2>VII. Primordial Disintegration</h2>
+
+        <h3>1. Definition</h3>
+
+        <p>
+            Primordial disintegration is the process through which an
+            existence loses the fundamental relationships that allow it
+            to be recognized as a distinct whole.
+        </p>
+
+        <p>
+            This process is not biological death, the destruction of matter,
+            or the erasure of memory. An existence may lose its identity
+            while still leaving behind principles of life, cessation,
+            continuity, or distinction.
+        </p>
+
+        <h3>2. Layers Subject to Disintegration</h3>
+
+        <ul>
+            <li><strong>Form Layer:</strong> The body, matter, and shape are no longer maintained.</li>
+            <li><strong>Functional Layer:</strong> Components no longer serve the same unified whole.</li>
+            <li><strong>Perceptual Layer:</strong> The conditions that allow an existence to be recognized as a distinct reality are separated.</li>
+            <li><strong>Identity Layer:</strong> Name, origin, and history no longer converge around the same center.</li>
+            <li><strong>Relational Layer:</strong> Belonging, distinction, influence, and dependence lose their connections.</li>
+            <li><strong>Ontological Layer:</strong> The principles that give an existence meaning are separated from that specific existence.</li>
+        </ul>
+    </section>
+
+    <section class="record-section" id="section-8">
+        <h2>VIII. Consciousness Particles</h2>
+
+        <h3>1. Definition</h3>
+
+        <p>
+            A consciousness particle is an abstract unit formed when the
+            White Space separates an existence from its original structure
+            and relationships, yet cannot completely eliminate the principle
+            that once allowed that existence to possess meaning or to be
+            perceived as a reality.
+        </p>
+
+        <p>
+            A consciousness particle is not a thought, a memory, or a
+            miniature individual. It is the remaining ontological meaning
+            after its origin can no longer maintain its original form.
+        </p>
+
+        <h3>2. A Consciousness Particle as the "Reason for Existence"</h3>
+
+        <p>
+            An object is not recognized solely by its shape. It is also
+            defined by the meaning of its presence.
+        </p>
+
+        <p>
+            A living organism carries the principles of life and continuity.
+            A death carries the principle of cessation. A law carries the
+            principle of the capacity to establish order.
+        </p>
+
+        <p>
+            When these structures disintegrate, the abstract principles
+            beneath them may persist as consciousness particles.
+        </p>
+
+        <h3>3. A Consciousness Particle Does Not Represent a Part of an Object</h3>
+
+        <p>
+            A consciousness particle is not equivalent to a fragment of
+            a body, a piece of memory, or a unit of energy. It may carry
+            a principle such as:
+        </p>
+
+        <ul>
+            <li>The quality of being alive.</li>
+            <li>The quality of being dead.</li>
+            <li>Continuity.</li>
+            <li>Individuality.</li>
+            <li>Perceivability.</li>
+            <li>Purpose.</li>
+            <li>Origin.</li>
+            <li>The capacity to be influenced.</li>
+            <li>The capacity to produce meaning.</li>
+            <li>The quality of belonging to no system whatsoever.</li>
+        </ul>
+
+        <p>
+            A consciousness particle is the more abstract aspect of the
+            principle that allows an individual or event to be identified.
+        </p>
+
+        <h3>4. Types of Consciousness Particles</h3>
+
+        <h4>Essence Particles</h4>
+        <p>
+            Carry the principles that allow an existence to be recognized
+            as belonging to a certain category, such as life, materiality,
+            or individuality.
+        </p>
+
+        <h4>Relational Particles</h4>
+        <p>
+            Carry the meaning of relationships between an existence and
+            something else, such as belonging, separation, dependence,
+            or being influenced.
+        </p>
+
+        <h4>Presence Particles</h4>
+        <p>
+            Carry the principle that allows something to be regarded as
+            existing even without form, position, or a clearly defined
+            perceiving subject.
+        </p>
+
+        <h4>Meaning Particles</h4>
+        <p>
+            Carry the role or value an existence once possessed within
+            its original structure of reality.
+        </p>
+
+        <h4>Negation Particles</h4>
+        <p>
+            Carry traces of what an existence is not, such as not being
+            matter, no longer being alive, or not belonging to a specific
+            world.
+        </p>
+
+        <h4>Ontological Particles</h4>
+        <p>
+            Carry the fundamental conditions for distinguishing existence
+            from non-existence, essence from manifestation, or reality
+            from trace.
+        </p>
+
+        <h3>5. Examples of Disintegration Results</h3>
+
+        <p>
+            A living organism may leave behind the quality of life, the
+            continuity of an individual, and the ability to distinguish
+            a body from its environment. It does not necessarily leave
+            behind thought or memory.
+        </p>
+
+        <p>
+            An object may leave behind presence, the capacity to exert
+            influence, and the distinction between the object and empty space.
+        </p>
+
+        <p>
+            A soul may leave behind the quality of existence independent
+            of matter and the ability to maintain its essence when its
+            form changes.
+        </p>
+
+        <p>
+            A law may leave behind the principle of establishing order
+            and the capacity to connect conditions with results.
+        </p>
+
+        <p>
+            A death may leave behind the meaning of cessation and the
+            separation between existence and form.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-9">
+        <h2>IX. Forms of Existence Within the White Space</h2>
+
+        <h3>1. Original Existence</h3>
+        <p>
+            A structure that enters the White Space while retaining its
+            own form, essence, origin, or system of relationships.
+        </p>
+
+        <h3>2. Disintegrated Existence</h3>
+        <p>
+            A state in which the principles that once belonged to the same
+            whole have been separated from one another but have not yet
+            merged into a new structure.
+        </p>
+
+        <h3>3. Residual Existence</h3>
+        <p>
+            A principle or meaning that continues to exist after its origin
+            and specific object are no longer present.
+        </p>
+
+        <h3>4. Resonant Existence</h3>
+        <p>
+            A collection of consciousness particles that alter or reinforce
+            one another's meaning without yet forming a unified center.
+        </p>
+
+        <h3>5. Concreted Existence</h3>
+        <p>
+            A structure formed when multiple consciousness particles merge
+            around a shared relationship or principle. WL-Σ-01 is believed
+            to belong to this category.
+        </p>
+
+        <h3>6. Unclassifiable Existence</h3>
+        <p>
+            Structures may emerge that no longer conform to the concepts
+            of "one", "many", "individual", or "process". In such cases,
+            the question of quantity may no longer be applicable.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-10">
+        <h2>X. Perception and Communication</h2>
+
+        <p>
+            Perception within the White Space does not require sensory
+            organs. One structure recognizes another when its meaning
+            or essence is altered by the presence of the other structure.
+        </p>
+
+        <p>
+            If communication exists, it does not occur through sound or
+            sequential symbols. Structures exchange information through
+            the transmission or resonance of ontological principles.
+        </p>
+
+        <p>An existence may perceive:</p>
+
+        <ul>
+            <li>The quality of life without belonging to a living organism.</li>
+            <li>The quality of cessation without experiencing death.</li>
+            <li>The quality of belonging without having a place to belong to.</li>
+            <li>The quality of presence without having a position.</li>
+            <li>An essence that no longer has an object to carry it.</li>
+        </ul>
+
+        <p>
+            The perception of a principle does not prove that the principle
+            belongs to the structure perceiving it.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-11">
+        <h2>XI. Relationship with WL-Σ-01</h2>
+
+        <h3>1. Emergent Formation Hypothesis</h3>
+
+        <p>
+            The White Space disintegrates existences. Their consciousness
+            particles accumulate and condense. WL-Σ-01 is the natural
+            result of this process.
+        </p>
+
+        <h3>2. Self-Maintaining Process Hypothesis</h3>
+
+        <p>
+            WL-Σ-01 possesses no individual boundary. It is a continuous
+            process that receives, merges, and maintains separated
+            principles of existence.
+        </p>
+
+        <h3>3. Residual Structure Hypothesis</h3>
+
+        <p>
+            WL-Σ-01 is a concentrated remainder of the principles that
+            the White Space cannot completely erase.
+        </p>
+
+        <p>
+            Under this hypothesis, WL-Σ-01 does not consume thoughts
+            or minds. It absorbs the remaining ontological conditions
+            and meanings of things that have been disintegrated.
+        </p>
+
+        <h3>4. Three Hypothetical Stages of Consumption</h3>
+
+        <h4>Stage I — Severance from Origin</h4>
+        <p>
+            A consciousness particle loses its connection to the existence
+            that once gave rise to its principle.
+        </p>
+
+        <h4>Stage II — Ontological Resonance</h4>
+        <p>
+            Similar or opposing principles begin to alter one another's
+            meaning. The quality of life may resonate with the quality
+            of death. Individuality may resonate with collectivity.
+        </p>
+
+        <h4>Stage III — Merger of Meaning</h4>
+        <p>
+            A consciousness particle no longer manifests as an independent
+            principle. It becomes part of the ontological structure of WL-Σ-01.
+        </p>
+    </section>
+
+    <section class="record-section" id="section-12">
+        <h2>XII. Limitations and Unknowns</h2>
+
+        <p>The following matters remain undetermined:</p>
+
+        <ol>
+            <li>Whether the White Space existed before all consciousness.</li>
+            <li>Whether something that does not possess the quality of consciousness can exist within the White Space.</li>
+            <li>Whether every existence that enters it is certain to undergo disintegration.</li>
+            <li>Whether disintegration begins immediately or requires an intermediate condition.</li>
+            <li>Whether any structure is immune to primordial disintegration.</li>
+            <li>Whether a consciousness particle can maintain its independence indefinitely.</li>
+            <li>Whether the particles can form structures other than WL-Σ-01.</li>
+            <li>Whether an original existence can be restored from consciousness particles.</li>
+            <li>Whether a principle can exist when every system that applies it has disappeared.</li>
+            <li>Whether the White Space possesses self-awareness or merely maintains the conditions of perception.</li>
+            <li>Whether WL-Σ-01 is the sole center of concretion or merely one structure among several similar structures.</li>
+            <li>Whether the concept of "outside the White Space" retains any meaning when the domain's boundaries cannot be determined.</li>
+        </ol>
+    </section>
+
+    <section class="record-section" id="section-13">
+        <h2>XIII. Core Proposition</h2>
+
+        <p>
+            The White Space does not erase existence in the conventional sense.
+        </p>
+
+        <p>
+            It separates existences from the connections that allow them
+            to be recognized as themselves. Form, origin, identity, and
+            function disintegrate. The abstract conditions that give them
+            meaning may continue to exist in the form of consciousness particles.
+        </p>
+
+        <p>
+            Consciousness particles are not fragmented minds. They are
+            principles of existence that have lost their specific origins
+            but have not lost their capacity to produce distinctions
+            within reality.
+        </p>
+
+        <div class="record-quote">
+            The White Space does not turn everything into beings that think.
+            It separates every existence from the reason that makes it what
+            it is, then preserves the ontological principles that have lost
+            their origins.
+        </div>
+
+        <div class="record-quote">
+            An existence may no longer exist as itself.
+            Yet what gave it meaning may continue to be present.
+        </div>
+    </section>
+
+    <div class="record-note">
+        <strong>ARCHIVE CROSS-REFERENCE</strong>
+        <p>
+            For the recorded entity associated with the White Space,
+            refer to:
+        </p>
+        <a href="../entities/entity-001.html">
+            WL-Σ-01 — THE EATER OF ERASED THINGS
+        </a>
+    </div>
+
+    <a class="record-link" href="../pages/cosmology.html">
+        ← RETURN TO COSMOLOGY INDEX
+    </a>
+
+</div>
+</main>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
